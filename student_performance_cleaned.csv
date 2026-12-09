@@ -1,0 +1,201 @@
+Student_ID,Gender,Age,Study_Hours,Attendance_Percent,Assignment_Marks,Exam_Marks,Final_Result
+STU001,Male,21,3.9,88.0,53.2,60.0,Pass
+STU002,Male,18,2.0,97.7,46.8,41.2,Needs Improvement
+STU003,Female,22,4.6,85.8,64.3,70.6,Pass
+STU004,Male,19,4.8,90.8,55.9,54.9,Pass
+STU005,Male,22,3.4,66.5,43.0,22.0,Needs Improvement
+STU006,Female,19,1.7,84.6,41.3,45.6,Needs Improvement
+STU007,Male,17,3.7,77.4,52.5,57.3,Pass
+STU008,Male,21,3.1,74.0,56.9,49.2,Needs Improvement
+STU009,Male,17,3.5,77.1,36.4,31.5,Needs Improvement
+STU010,Male,21,2.3,82.0,36.2,48.4,Needs Improvement
+STU011,Male,17,4.7,93.2,46.8,51.2,Pass
+STU012,Male,18,4.6,73.1,39.3,56.0,Pass
+STU013,Female,20,3.6,85.6,47.5,37.7,Needs Improvement
+STU014,Male,22,5.1,80.6,66.4,63.7,Pass
+STU015,Male,19,4.2,82.1,53.5,46.1,Needs Improvement
+STU016,Male,17,2.3,94.0,48.1,34.4,Needs Improvement
+STU017,Female,18,4.0,89.8,63.8,63.2,Pass
+STU018,Female,22,2.2,97.0,56.4,49.8,Needs Improvement
+STU019,Male,21,4.7,83.6,58.1,51.0,Pass
+STU020,Male,17,3.4,78.7,63.0,63.2,Pass
+STU021,Male,19,3.2,83.0,51.9,44.6,Needs Improvement
+STU022,Female,18,2.5,87.2,41.0,46.6,Needs Improvement
+STU023,Female,18,5.2,86.6,56.3,64.8,Pass
+STU024,Male,22,3.3,75.2,39.6,40.3,Needs Improvement
+STU025,Female,20,2.9,85.8,42.4,52.6,Pass
+STU026,Male,18,3.0,87.1,51.45,43.7,Needs Improvement
+STU027,Female,20,4.2,100.0,62.7,56.9,Pass
+STU028,Female,19,4.0,100.0,68.8,73.2,Pass
+STU029,Male,17,4.1,77.3,44.3,41.6,Needs Improvement
+STU030,Female,19,4.1,82.4,58.7,29.8,Needs Improvement
+STU031,Male,18,6.5,71.8,59.2,80.7,Pass
+STU032,Male,18,3.4,79.7,53.5,71.5,Pass
+STU033,Male,22,2.8,87.8,47.9,43.9,Needs Improvement
+STU034,Female,21,2.4,95.9,32.2,28.8,Needs Improvement
+STU035,Female,17,4.4,78.4,64.2,51.0,Pass
+STU036,Male,22,5.1,79.1,55.6,55.8,Pass
+STU037,Female,20,3.3,65.7,47.4,41.6,Needs Improvement
+STU038,Female,22,2.3,83.5,38.1,32.5,Needs Improvement
+STU039,Female,21,2.3,75.4,41.5,46.8,Needs Improvement
+STU040,Male,19,4.4,80.2,60.5,60.3,Pass
+STU041,Female,20,3.4,77.1,56.2,39.8,Needs Improvement
+STU042,Female,20,4.3,84.2,58.9,62.5,Pass
+STU043,Male,21,2.6,69.2,50.7,60.6,Pass
+STU044,Female,18,3.8,71.8,64.7,50.3,Pass
+STU045,Male,18,3.7,100.0,50.6,54.1,Pass
+STU046,Male,18,3.8,73.4,42.2,47.6,Needs Improvement
+STU047,Male,18,4.7,75.1,67.1,61.3,Pass
+STU048,Male,17,3.8,100.0,51.4,41.1,Needs Improvement
+STU049,Female,17,4.5,100.0,66.2,63.8,Pass
+STU050,Female,22,3.6,74.5,56.0,44.2,Needs Improvement
+STU051,Female,17,3.9,81.7,53.5,71.0,Pass
+STU052,Female,22,4.4,88.1,59.7,55.9,Pass
+STU053,Male,17,1.5,100.0,57.9,60.9,Pass
+STU054,Male,21,3.1,76.1,66.9,34.4,Needs Improvement
+STU055,Male,18,2.8,82.8,49.8,52.4,Pass
+STU056,Male,20,2.6,92.0,49.3,51.5,Pass
+STU057,Male,18,3.1,88.9,59.2,41.6,Needs Improvement
+STU058,Female,19,5.6,81.6,56.2,64.4,Pass
+STU059,Female,19,2.3,83.8,49.1,55.7,Pass
+STU060,Male,20,4.9,72.6,59.1,51.8,Pass
+STU061,Female,19,1.1,82.9,43.2,19.4,Needs Improvement
+STU062,Male,20,3.0,82.6,43.5,47.4,Needs Improvement
+STU063,Male,21,3.7,87.1,40.9,44.3,Needs Improvement
+STU064,Male,19,4.3,80.0,40.0,51.0,Pass
+STU065,Male,19,4.5,89.2,48.5,57.9,Pass
+STU066,Male,17,4.6,94.1,54.4,44.0,Needs Improvement
+STU067,Male,19,3.0,86.4,47.7,32.7,Needs Improvement
+STU068,Male,17,2.9,88.2,64.8,53.3,Pass
+STU069,Female,18,4.7,85.5,67.4,53.4,Pass
+STU070,Female,22,3.2,85.0,43.5,24.0,Needs Improvement
+STU071,Male,17,1.7,78.5,46.4,46.1,Needs Improvement
+STU072,Male,19,1.9,87.8,41.3,45.5,Needs Improvement
+STU073,Male,22,2.2,84.1,43.8,36.1,Needs Improvement
+STU074,Male,22,4.2,100.0,57.5,47.5,Needs Improvement
+STU075,Male,17,3.7,99.2,58.5,65.8,Pass
+STU076,Male,17,4.5,88.5,54.6,61.8,Pass
+STU077,Male,19,2.9,78.1,58.0,69.1,Pass
+STU078,Female,20,3.7,85.6,44.5,53.3,Pass
+STU079,Female,22,4.4,95.7,56.9,64.1,Pass
+STU080,Female,18,3.1,87.4,71.1,47.8,Needs Improvement
+STU081,Female,17,4.1,89.3,57.5,64.8,Pass
+STU082,Male,18,2.6,69.3,59.3,46.4,Needs Improvement
+STU083,Female,22,3.0,93.3,50.7,63.6,Pass
+STU084,Female,17,3.0,89.1,54.5,44.3,Needs Improvement
+STU085,Female,19,1.8,75.0,43.7,33.4,Needs Improvement
+STU086,Male,17,4.2,80.8,54.5,49.1,Needs Improvement
+STU087,Male,17,2.8,87.4,43.0,56.0,Pass
+STU088,Female,22,3.5,85.5,56.0,66.5,Pass
+STU089,Male,17,4.2,82.4,49.1,49.8,Needs Improvement
+STU090,Male,18,3.4,84.1,61.0,50.4,Pass
+STU091,Male,22,4.4,85.6,65.8,59.2,Pass
+STU092,Male,20,3.4,86.4,54.7,48.4,Needs Improvement
+STU093,Male,17,2.9,98.2,47.2,61.9,Pass
+STU094,Female,19,3.4,61.9,55.6,20.0,Needs Improvement
+STU095,Male,22,1.1,82.9,38.2,28.1,Needs Improvement
+STU096,Female,19,1.5,86.6,49.9,31.8,Needs Improvement
+STU097,Female,20,1.6,87.7,28.6,17.9,Needs Improvement
+STU098,Male,20,2.1,81.7,42.8,32.1,Needs Improvement
+STU099,Male,20,4.1,69.2,39.4,39.9,Needs Improvement
+STU100,Male,18,2.2,88.0,34.2,42.7,Needs Improvement
+STU101,Female,22,3.0,100.0,60.8,64.5,Pass
+STU102,Female,22,5.3,71.2,68.8,51.0,Pass
+STU103,Female,17,3.0,92.8,44.3,40.7,Needs Improvement
+STU104,Male,21,4.5,82.0,45.6,55.8,Pass
+STU105,Male,21,2.2,84.4,22.999999999999993,53.7,Pass
+STU106,Male,21,3.2,75.5,46.7,36.4,Needs Improvement
+STU107,Male,19,2.2,82.0,65.2,33.1,Needs Improvement
+STU108,Female,19,3.0,96.7,53.6,58.1,Pass
+STU109,Female,22,4.7,90.2,53.9,57.9,Pass
+STU110,Female,17,1.1,100.0,44.1,48.5,Needs Improvement
+STU111,Female,21,4.1,95.6,43.1,58.5,Pass
+STU112,Female,22,3.8,89.0,51.8,61.6,Pass
+STU113,Female,21,2.7,100.0,49.1,41.2,Needs Improvement
+STU114,Female,19,1.5,89.0,41.7,40.4,Needs Improvement
+STU115,Male,20,3.6,92.5,59.3,52.4,Pass
+STU116,Female,17,2.8,82.3,51.6,33.7,Needs Improvement
+STU117,Female,22,3.8,85.6,59.5,37.8,Needs Improvement
+STU118,Female,19,3.5,78.7,47.1,56.1,Pass
+STU119,Female,17,5.7,93.9,70.9,64.3,Pass
+STU120,Male,21,3.2,74.4,63.9,35.3,Needs Improvement
+STU121,Female,20,2.1,92.0,37.6,44.2,Needs Improvement
+STU122,Female,20,3.8,83.3,46.7,63.4,Pass
+STU123,Female,17,3.8,95.5,64.7,34.0,Needs Improvement
+STU124,Male,21,5.4,91.8,60.5,50.1,Pass
+STU125,Male,20,4.7,100.0,69.6,54.3,Pass
+STU126,Female,21,4.0,91.6,51.5,71.2,Pass
+STU127,Female,21,5.5,70.9,74.4,61.4,Pass
+STU128,Female,18,1.8,84.4,45.2,48.7,Needs Improvement
+STU129,Female,18,2.6,74.5,50.1,30.8,Needs Improvement
+STU130,Male,22,2.2,80.3,58.5,30.6,Needs Improvement
+STU131,Male,20,3.0,98.6,51.45,57.2,Pass
+STU132,Male,19,1.6,90.7,35.3,42.3,Needs Improvement
+STU133,Female,18,4.4,78.7,53.4,59.9,Pass
+STU134,Female,20,3.2,75.9,54.6,44.3,Needs Improvement
+STU135,Female,21,1.4,85.3,29.7,41.8,Needs Improvement
+STU136,Female,17,2.1,74.1,50.5,40.5,Needs Improvement
+STU137,Male,20,3.9,79.0,50.4,59.5,Pass
+STU138,Female,22,4.7,87.8,67.5,67.3,Pass
+STU139,Female,18,6.3,95.4,47.3,55.5,Pass
+STU140,Male,18,6.6000000000000005,90.5,66.6,55.2,Pass
+STU141,Female,22,4.1,64.4,41.9,57.5,Pass
+STU142,Female,17,2.1,87.7,39.0,55.8,Pass
+STU143,Female,19,0.5,85.6,39.6,23.4,Needs Improvement
+STU144,Female,19,3.9,88.7,52.9,36.2,Needs Improvement
+STU145,Female,21,2.4,99.5,44.8,50.5,Pass
+STU146,Female,17,2.9,66.4,48.3,50.6,Pass
+STU147,Female,19,2.6,79.7,49.8,62.2,Pass
+STU148,Female,17,3.3,90.3,43.4,57.1,Pass
+STU149,Female,21,5.0,70.8,65.6,51.5,Pass
+STU150,Male,20,3.7,98.3,58.9,48.3,Needs Improvement
+STU151,Female,19,3.3,88.3,54.5,51.0,Pass
+STU152,Male,19,2.1,92.6,49.7,42.2,Needs Improvement
+STU153,Male,17,1.2,79.9,43.1,25.2,Needs Improvement
+STU154,Female,22,2.8,92.3,65.4,70.2,Pass
+STU155,Male,20,3.4,94.6,51.4,72.0,Pass
+STU156,Female,18,6.0,87.1,62.4,78.2,Pass
+STU157,Female,19,3.7,87.1,47.4,43.9,Needs Improvement
+STU158,Female,21,4.9,87.4,51.1,68.9,Pass
+STU159,Female,21,2.8,77.2,39.0,50.7,Pass
+STU160,Female,19,1.8,83.7,37.1,45.3,Needs Improvement
+STU161,Female,18,2.1,83.6,45.2,55.2,Pass
+STU162,Male,20,2.5,88.5,50.1,52.7,Pass
+STU163,Female,20,6.5,94.0,67.8,79.7,Pass
+STU164,Male,20,2.4,75.5,40.6,47.4,Needs Improvement
+STU165,Male,17,4.7,83.9,65.6,61.3,Pass
+STU166,Male,19,2.2,98.3,52.1,30.5,Needs Improvement
+STU167,Female,20,4.8,78.3,57.7,51.0,Pass
+STU168,Male,22,4.0,77.6,50.0,46.3,Needs Improvement
+STU169,Male,20,3.3,86.8,55.8,37.8,Needs Improvement
+STU170,Male,19,3.4,92.6,53.7,70.4,Pass
+STU171,Female,20,2.6,85.1,36.3,63.1,Pass
+STU172,Male,18,4.1,97.0,55.1,72.8,Pass
+STU173,Male,17,2.9,92.7,51.4,52.7,Pass
+STU174,Female,21,1.8,92.6,36.7,57.1,Pass
+STU175,Female,22,1.7,90.0,45.1,42.4,Needs Improvement
+STU176,Female,22,3.7,100.0,42.1,60.0,Pass
+STU177,Male,20,5.7,83.2,74.2,52.9,Pass
+STU178,Female,17,3.7,67.0,63.6,50.3,Pass
+STU179,Female,22,3.3,99.4,49.6,55.9,Pass
+STU180,Male,19,3.9,80.9,57.4,39.2,Needs Improvement
+STU181,Female,18,5.3,86.0,42.4,62.0,Pass
+STU182,Female,22,3.8,96.8,44.8,56.4,Pass
+STU183,Male,21,2.9,70.6,47.3,60.7,Pass
+STU184,Male,21,5.0,73.7,51.7,65.5,Pass
+STU185,Male,18,4.1,70.6,61.2,49.9,Needs Improvement
+STU186,Male,22,5.7,77.9,79.2,64.1,Pass
+STU187,Female,19,3.8,89.0,44.4,54.6,Pass
+STU188,Male,20,1.8,89.7,37.2,40.6,Needs Improvement
+STU189,Male,21,1.6,87.5,44.8,29.8,Needs Improvement
+STU190,Female,20,5.8,72.3,76.9,59.2,Pass
+STU191,Female,18,5.9,64.2,54.8,51.0,Pass
+STU192,Female,18,3.2,85.5,53.2,37.4,Needs Improvement
+STU193,Female,19,3.0,80.8,64.4,51.7,Pass
+STU194,Female,22,5.5,89.1,49.5,68.9,Pass
+STU195,Female,21,2.0,91.3,34.5,26.3,Needs Improvement
+STU196,Male,19,2.2,86.2,42.8,42.9,Needs Improvement
+STU197,Female,21,4.4,91.8,52.8,69.0,Pass
+STU198,Male,21,2.9,87.1,56.2,59.2,Pass
+STU199,Male,19,3.5,89.8,54.4,63.1,Pass
+STU200,Male,19,3.3,78.7,37.2,48.0,Needs Improvement
